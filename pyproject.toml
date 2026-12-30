@@ -1,0 +1,8 @@
+[project]
+name = "timebeeper"
+version = "0.9b0"
+description = "Work interval timer with sound signals and progress bar"
+requires-python = ">=3.9"
+dependencies = [
+    "playsound3",
+]
