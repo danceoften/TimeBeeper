@@ -1,6 +1,8 @@
-# TimeBeeper
+<p align="center">
+  <img src="timebeeper.svg" alt="TimeBeeper" width="640" />
+</p>
 
-![TimeBeeper Banner](timebeeper.svg)
+# TimeBeeper
 
 Timer for managing work intervals and breaks with sound signals and a progress bar.
 
