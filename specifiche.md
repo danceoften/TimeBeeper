@@ -95,7 +95,7 @@ Il programma è un timer per gestire intervalli di lavoro e pause, con suoni dis
 ## **Requisiti tecnici**
 
 ### **1. Linguaggio e librerie**
-- **Linguaggio**: Python 3.11.
+- **Linguaggio**: Python 3.9+.
 - **Librerie**:
   - `json` per la lettura/scrittura del file di configurazione.
   - `pathlib.Path` per la gestione del path del file di configurazione.
