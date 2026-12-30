@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="16" x2="236" y2="244" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111C32"/>
+      <stop offset="1" stop-color="#080E1A"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="60" y1="60" x2="196" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71D7FF"/>
+      <stop offset="1" stop-color="#538BFF"/>
+    </linearGradient>
+    <linearGradient id="green" x1="60" y1="60" x2="196" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70E1B5"/>
+      <stop offset="1" stop-color="#22C97A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#267CFF" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#267CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- App background -->
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <circle cx="128" cy="128" r="110" fill="url(#glow)"/>
+
+  <!-- Clock face -->
+  <circle cx="128" cy="128" r="90" fill="#0D1828" stroke="#1E3A5F" stroke-width="4"/>
+  <circle cx="128" cy="128" r="82" fill="none" stroke="#1A2F4A" stroke-width="1.5"/>
+
+  <!-- Hour ticks -->
+  <g stroke="#B8C8E2" stroke-opacity=".4" stroke-width="2.5" stroke-linecap="round">
+    <line x1="128" y1="42"  x2="128" y2="56"/>
+    <line x1="128" y1="200" x2="128" y2="214"/>
+    <line x1="42"  y1="128" x2="56"  y2="128"/>
+    <line x1="200" y1="128" x2="214" y2="128"/>
+    <line x1="68"  y1="68"  x2="78"  y2="78"/>
+    <line x1="178" y1="178" x2="188" y2="188"/>
+    <line x1="188" y1="68"  x2="178" y2="78"/>
+    <line x1="78"  y1="178" x2="68"  y2="188"/>
+  </g>
+
+  <!-- Hand 40min (blu) — 240° -->
+  <!-- punta: 128 + 68*sin(240°) = 128-58.9=69 / 128 - 68*cos(240°) = 128+34=162 -->
+  <line x1="128" y1="128" x2="69" y2="162"
+        stroke="url(#blue)" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Hand 15min (verde) — 90° -->
+  <!-- punta: 128 + 60*sin(90°) = 188 / 128 - 60*cos(90°) = 128 -->
+  <line x1="128" y1="128" x2="188" y2="128"
+        stroke="url(#green)" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Center dot -->
+  <circle cx="128" cy="128" r="7" fill="#71D7FF"/>
+  <circle cx="128" cy="128" r="3.5" fill="#F4F8FF"/>
+
+  <!-- Labels -->
+  <text x="50" y="182" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#71D7FF" fill-opacity=".9">40</text>
+  <text x="192" y="124" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#70E1B5" fill-opacity=".9">15</text>
+</svg>
